@@ -1,8 +1,8 @@
 # ChatGPT Desktop Bridge v2.2.0-beta.1
 
-[简体中文安装指南](README.md) · [English installation guide](README.en.md) · [MIT](LICENSE)
+[简体中文安装指南](INSTALL.md) · [English installation guide](INSTALL.en.md) · [MIT](LICENSE)
 
-## 首次公开测试候选版
+## 首次公开测试版
 
 适用于 Windows 上的 ChatGPT 与 Clawd on Desk。Bridge 通过 Windows UI Automation 识别前台和后台对话活动，在本机向 Clawd 上报状态，保留原有 Codex Hooks。
 
@@ -14,7 +14,7 @@
 
 **验证范围**包括离线回归、隔离注册与注销、Windows 测试键和真实计划任务的创建、定时运行及清理。尚未在独立账户完整验收真实客户端登录。相同或变化的标题、UIA 缺失、HTTP 中断以及心跳文件缺失仍可能影响状态同步。长期内存趋势仍在评估。配置中的 `monitorVersion` 沿用 2.1.0。
 
-## First public beta candidate
+## First public beta
 
 The Bridge detects active and background conversations in ChatGPT for Windows through Windows UI Automation. It reports status locally to Clawd on Desk and keeps native Codex hooks intact.
 
