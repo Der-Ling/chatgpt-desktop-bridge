@@ -1,0 +1,40 @@
+{
+  "agentId": "<CUSTOM_AGENT_ID>",
+  "catalogDb": "<USER_PROFILE>\\.codex\\sqlite\\codex.db",
+  "clawdPath": "<CLAWD_INSTALL_DIR>\\Clawd on Desk.exe",
+  "pollMilliseconds": 500,
+  "backgroundPollSeconds": 2,
+  "idlePollMilliseconds": 3000,
+  "waitPollMilliseconds": 5000,
+  "monitorVersion": "2.1.0",
+  "logMaxBytes": 5242880,
+  "heartbeatSeconds": 1,
+  "recognition": {
+    "modeRegex": {
+      "verified": [
+        "^切换模式[，,]\\s*当前模式[：:]\\s*(.+)$",
+        "^Switch mode,\\s*current mode[：:]\\s*(.+)$"
+      ],
+      "candidates": []
+    },
+    "stopNames": {
+      "verified": ["停止", "Stop"],
+      "candidates": ["停止生成", "Stop generating", "停止流式传输", "Stop streaming"]
+    },
+    "thinkingNames": {
+      "verified": ["正在思考", "Thinking"],
+      "candidates": ["思考中", "Reasoning", "正在推理"]
+    },
+    "runningStatusNames": {
+      "verified": ["处理中"],
+      "candidates": ["Processing", "Running", "生成中", "Generating", "进行中", "In progress"]
+    }
+  },
+  "supervisor": {
+    "graceSeconds": 15,
+    "staleSeconds": 30,
+    "backoffMinSeconds": 2,
+    "backoffMaxSeconds": 300,
+    "startupWaitSeconds": 120
+  }
+}
